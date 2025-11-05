@@ -1,0 +1,14 @@
+{
+  "name": "survey-app-vercel",
+  "version": "1.0.0",
+  "description": "Node.js survey app on Vercel",
+  "main": "api/submit-survey.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "body-parser": "^1.20.2"
+  }
+}
